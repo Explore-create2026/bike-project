@@ -1,0 +1,6 @@
+{
+  "name": "R & L Consultancy — Pre-Owned Motorcycle Showroom",
+  "description": "Demo showroom website for R & L Consultancy in BTM Layout, Bengaluru featuring curated pre-owned Indian motorcycles, search filters, WhatsApp enquiry, and a local prototype admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
