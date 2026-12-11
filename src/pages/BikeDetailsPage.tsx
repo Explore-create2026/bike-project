@@ -332,7 +332,7 @@ export function BikeDetailsPage() {
             <EnquiryForm
               selectedBike={bike}
               title="Enquire About This Bike"
-              subtitle="Leave your contact details to schedule a demo test ride at BTM Layout, Bengaluru."
+              subtitle={`Leave your contact details to schedule a demo test ride at ${settings.locationShort}.`}
             />
           </div>
         </div>

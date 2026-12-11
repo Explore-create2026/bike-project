@@ -49,8 +49,8 @@ const EMPTY_BIKE_FORM: Omit<Bike, 'id' | 'isDemo'> = {
   transmission: '5-Speed Manual',
   fuelType: 'Petrol',
   ownership: '1st Owner',
-  registrationCity: 'Bengaluru (KA-01)',
-  location: 'BTM Layout, Bengaluru',
+  registrationCity: 'Demo City (RTO-01)',
+  location: 'Auto Hub Road, Demo City',
   condition: 'Excellent — Demo Inspection Passed',
   category: 'Cruiser',
   color: 'Matte Black',
@@ -59,7 +59,7 @@ const EMPTY_BIKE_FORM: Omit<Bike, 'id' | 'isDemo'> = {
   featured: false,
   status: 'Available',
   overview:
-    'Well-maintained pre-owned motorcycle displayed in our BTM Layout Bengaluru demo showcase.',
+    'Well-maintained pre-owned motorcycle displayed in the Bike World demo showcase.',
   highlights: ['Demo Inspection Done', 'Clear RC Record'],
 };
 
@@ -712,14 +712,65 @@ export function AdminDashboardPage() {
                     <span>Configurable Business Details</span>
                   </div>
                   <h2 className="font-display text-2xl font-bold text-white">
-                    WhatsApp Settings &amp; Editable Marketing Copy
+                    Showroom Identity, Address &amp; Editable Marketing Copy
                   </h2>
                   <p className="text-xs text-[#A1A1AA] mt-1">
-                    Update placeholder contact details and customize the 4 &ldquo;Why Choose R &amp; L Consultancy?&rdquo; statements displayed on the homepage.
+                    Update showroom name, demo address, contact placeholders, and customize the 4 &ldquo;Why Choose {settings.businessName}?&rdquo; statements displayed on the homepage.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-xs font-medium text-[#A1A1AA] mb-1.5">
+                      Company / Showroom Name
+                    </label>
+                    <input
+                      type="text"
+                      value={settingsDraft.businessName}
+                      onChange={(e) =>
+                        setSettingsDraft((prev) => ({
+                          ...prev,
+                          businessName: e.target.value,
+                        }))
+                      }
+                      className="w-full px-3.5 py-2.5 bg-[#080808] border border-white/15 rounded-md text-sm text-white outline-none focus:border-[#FF6B22]"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-xs font-medium text-[#A1A1AA] mb-1.5">
+                      Short Address / Area
+                    </label>
+                    <input
+                      type="text"
+                      value={settingsDraft.locationShort}
+                      onChange={(e) =>
+                        setSettingsDraft((prev) => ({
+                          ...prev,
+                          locationShort: e.target.value,
+                        }))
+                      }
+                      className="w-full px-3.5 py-2.5 bg-[#080808] border border-white/15 rounded-md text-sm text-white outline-none focus:border-[#FF6B22]"
+                    />
+                  </div>
+
+                  <div className="sm:col-span-2">
+                    <label className="block text-xs font-medium text-[#A1A1AA] mb-1.5">
+                      Full Showroom Address
+                    </label>
+                    <input
+                      type="text"
+                      value={settingsDraft.locationFull}
+                      onChange={(e) =>
+                        setSettingsDraft((prev) => ({
+                          ...prev,
+                          locationFull: e.target.value,
+                        }))
+                      }
+                      className="w-full px-3.5 py-2.5 bg-[#080808] border border-white/15 rounded-md text-sm text-white outline-none focus:border-[#FF6B22]"
+                    />
+                  </div>
+
                   <div>
                     <label className="block text-xs font-medium text-[#A1A1AA] mb-1.5">
                       WhatsApp Number (with country code, digits only)
@@ -791,7 +842,7 @@ export function AdminDashboardPage() {
 
                 <div className="pt-4 border-t border-white/10 space-y-4">
                   <h3 className="font-display text-xl font-bold text-white">
-                    Editable &ldquo;Why Choose R &amp; L Consultancy?&rdquo; Cards
+                    Editable &ldquo;Why Choose {settings.businessName}?&rdquo; Cards
                   </h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {whyDraft.map((item, idx) => (

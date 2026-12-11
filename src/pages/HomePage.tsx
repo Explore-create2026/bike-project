@@ -20,7 +20,7 @@ import {
 } from '../data/demoContent';
 
 export function HomePage() {
-  const {bikes, whyChooseItems} = useShowroom();
+  const {bikes, settings, whyChooseItems} = useShowroom();
   const navigate = useNavigate();
 
   // Interactive Search Panel state
@@ -66,7 +66,7 @@ export function HomePage() {
       <section className="relative min-h-[540px] lg:min-h-[620px] flex items-center border-b border-white/10 overflow-hidden">
         <img
           src={HERO_SHOWROOM_IMAGE}
-          alt="R & L Consultancy pre-owned motorcycle showroom in BTM Layout, Bengaluru"
+          alt={`${settings.businessName} pre-owned motorcycle showroom`}
           referrerPolicy="no-referrer"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
@@ -83,7 +83,7 @@ export function HomePage() {
           <div className="max-w-2xl space-y-6">
             <p className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-[#FF6B22] tracking-wide">
               <MapPin className="w-4 h-4 shrink-0" />
-              <span>BTM Layout, Bengaluru · Demo Showroom Showcase</span>
+              <span>{settings.locationShort} · Demo Showroom Showcase</span>
             </p>
 
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.03] text-white text-balance">
@@ -91,7 +91,7 @@ export function HomePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-[#D4D4D8] leading-relaxed max-w-xl">
-              Explore quality pre-owned motorcycles from India&apos;s leading brands at R &amp; L Consultancy, BTM Layout, Bangalore.
+              Explore quality pre-owned motorcycles from India&apos;s leading brands at {settings.businessName}, {settings.locationShort}.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
@@ -264,7 +264,7 @@ export function HomePage() {
               Featured Pre-Owned Motorcycles
             </h2>
             <p className="text-sm text-[#A1A1AA] mt-1.5 max-w-2xl">
-              Handpicked sample listings across popular Bengaluru commuter, sport, and cruiser segments. Prices and availability shown are for presentation only.
+              Handpicked sample listings across popular commuter, sport, and cruiser segments. Prices and availability shown are for presentation only.
             </p>
           </div>
           <Link
@@ -319,7 +319,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* F. WHY CHOOSE R & L CONSULTANCY? */}
+      {/* F. WHY CHOOSE BIKE WORLD? */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
@@ -327,7 +327,7 @@ export function HomePage() {
               Showroom Promise (Editable Demo Statements)
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
-              Why Choose R &amp; L Consultancy?
+              Why Choose {settings.businessName}?
             </h2>
           </div>
           <Link
@@ -377,7 +377,7 @@ export function HomePage() {
               How It Works
             </h2>
             <p className="text-sm text-[#A1A1AA] mt-1.5">
-              From shortlisting online to taking a test ride in BTM Layout, Bengaluru.
+              From shortlisting online to taking a test ride at {settings.locationShort}.
             </p>
           </div>
 
@@ -409,7 +409,7 @@ export function HomePage() {
             Sample Demo Testimonials (For Presentation Only)
           </p>
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Rider Stories Across Bengaluru
+            Rider Stories From Demo Buyers
           </h2>
           <p className="text-sm text-[#A1A1AA] mt-1.5">
             Fictional sample reviews illustrating how verified customer feedback will appear once genuine buyer testimonials are added.
@@ -455,10 +455,10 @@ export function HomePage() {
                 Visit Our Showroom
               </p>
               <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-white text-balance">
-                R &amp; L Consultancy, BTM Layout
+                {settings.businessName}, {settings.locationShort}
               </h2>
               <p className="text-sm sm:text-base text-[#A1A1AA] leading-relaxed">
-                Conveniently positioned in BTM Layout, Bengaluru, Karnataka for riders coming from Koramangala, HSR Layout, JP Nagar, and Jayanagar.
+                Positioned at {settings.locationFull} — a sample showroom address for demonstration purposes, easily reachable from Central Avenue and North Ring Road.
               </p>
               <div className="pt-2 flex flex-wrap gap-3">
                 <Link

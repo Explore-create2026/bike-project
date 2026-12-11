@@ -10,7 +10,7 @@ type SortOption = 'newest' | 'price-asc' | 'price-desc';
 const ITEMS_PER_PAGE = 12;
 
 export function BuyBikesPage() {
-  const {bikes} = useShowroom();
+  const {bikes, settings} = useShowroom();
   const [searchParams, setSearchParams] = useSearchParams();
 
   const [query, setQuery] = useState(searchParams.get('q') || '');
@@ -338,7 +338,7 @@ export function BuyBikesPage() {
         <div className="border-b border-white/10 pb-6 mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <p className="text-xs font-medium text-[#FF6B22] mb-1">
-              R &amp; L Consultancy · Demo Inventory Catalogue
+              {settings.businessName} · Demo Inventory Catalogue
             </p>
             <h1 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
               {brand ? `${brand} Pre-Owned Bikes` : 'Buy Pre-Owned Motorcycles'}
@@ -348,7 +348,7 @@ export function BuyBikesPage() {
               <span className="font-mono font-semibold text-white tabular-nums">
                 {filteredBikes.length}
               </span>{' '}
-              matching demo {filteredBikes.length === 1 ? 'motorcycle' : 'motorcycles'} in BTM Layout, Bengaluru.
+              matching demo {filteredBikes.length === 1 ? 'motorcycle' : 'motorcycles'} at {settings.locationShort}.
             </p>
           </div>
 

@@ -15,11 +15,11 @@ import type {
 } from '../types/showroom';
 
 const STORAGE_KEYS = {
-  bikes: 'rl_consultancy_demo_bikes_v1',
-  enquiries: 'rl_consultancy_demo_enquiries_v1',
-  settings: 'rl_consultancy_demo_settings_v1',
-  whyChoose: 'rl_consultancy_demo_why_choose_v1',
-  adminAuth: 'rl_consultancy_demo_admin_auth_v1',
+  bikes: 'bike_world_demo_bikes_v1',
+  enquiries: 'bike_world_demo_enquiries_v1',
+  settings: 'bike_world_demo_settings_v1',
+  whyChoose: 'bike_world_demo_why_choose_v1',
+  adminAuth: 'bike_world_demo_admin_auth_v1',
 };
 
 interface NewEnquiryInput {
@@ -133,7 +133,7 @@ export function ShowroomProvider({children}: {children: React.ReactNode}) {
     const randomNum = Math.floor(100 + Math.random() * 899);
     const created: Bike = {
       ...input,
-      id: `RL-${code}-${randomNum}`,
+      id: `BW-${code}-${randomNum}`,
       isDemo: true,
     };
     setBikes((prev) => [created, ...prev]);

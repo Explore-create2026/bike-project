@@ -6,7 +6,7 @@ import {useShowroom} from '../context/ShowroomContext';
 import {BRANDS_LIST} from '../data/demoContent';
 
 export function BrandsPage() {
-  const {bikes} = useShowroom();
+  const {bikes, settings} = useShowroom();
 
   const brandStats = useMemo(() => {
     const map: Record<
@@ -45,7 +45,7 @@ export function BrandsPage() {
             Explore Motorcycles By Brand
           </h1>
           <p className="text-sm sm:text-base text-[#A1A1AA] mt-2 leading-relaxed">
-            R &amp; L Consultancy curates pre-owned models across 10 leading two-wheeler manufacturers in India. Click any brand below to browse matching demo inventory.
+            {settings.businessName} curates pre-owned models across 10 leading two-wheeler manufacturers in India. Click any brand below to browse matching demo inventory.
           </p>
         </div>
 

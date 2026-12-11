@@ -25,7 +25,7 @@ export function Navbar() {
 
   const generalWhatsAppUrl = buildWhatsAppUrl(
     settings.whatsappNumber,
-    'Hello R & L Consultancy (BTM Layout, Bengaluru), I would like to enquire about the pre-owned motorcycles shown in your demo showroom.'
+    `Hello ${settings.businessName} (${settings.locationShort}), I would like to enquire about the pre-owned motorcycles shown in your demo showroom.`
   );
 
   return (
@@ -35,7 +35,7 @@ export function Navbar() {
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             <p className="truncate">
               <span className="text-[#FF6B22] font-medium">Client Presentation Demo:</span>{' '}
-              Sample motorcycle inventory, demonstration prices, and fictional customer reviews for R &amp; L Consultancy, BTM Layout, Bengaluru.
+              Sample motorcycle inventory, demonstration prices, and fictional customer reviews for {settings.businessName}, {settings.locationShort}.
             </p>
             <button
               type="button"
@@ -54,7 +54,7 @@ export function Navbar() {
           <Link
             to="/"
             className="shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FF6B22] rounded"
-            aria-label="R & L Consultancy Home"
+            aria-label={`${settings.businessName} Home`}
           >
             <BrandLogo compact />
           </Link>

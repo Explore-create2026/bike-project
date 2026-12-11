@@ -3,13 +3,14 @@ import {useShowroom} from '../context/ShowroomContext';
 
 export function ShowroomMapPlaceholder() {
   const {settings} = useShowroom();
-  const directionsUrl =
-    'https://www.google.com/maps/search/?api=1&query=BTM+Layout,+Bengaluru,+Karnataka,+India';
+  const directionsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    settings.locationFull
+  )}`;
 
   return (
     <div className="bg-[#111111] border border-white/10 rounded-lg overflow-hidden">
       <div className="relative h-64 sm:h-72 bg-[#0b0c0e] overflow-hidden">
-        {/* Stylized BTM Layout Bengaluru road corridor vector placeholder */}
+        {/* Stylized Demo Showroom road corridor vector placeholder */}
         <svg
           viewBox="0 0 800 320"
           className="w-full h-full object-cover opacity-80"
@@ -31,7 +32,7 @@ export function ShowroomMapPlaceholder() {
             </pattern>
           </defs>
           <rect width="800" height="320" fill="url(#btmGrid)" />
-          {/* Major corridors around BTM Layout */}
+          {/* Major demo corridors */}
           <path
             d="M 0 190 Q 250 185 450 165 T 800 155"
             fill="none"
@@ -74,7 +75,7 @@ export function ShowroomMapPlaceholder() {
             fontWeight="600"
             fontFamily="Plus Jakarta Sans, sans-serif"
           >
-            R &amp; L Consultancy — BTM Layout, Bengaluru
+            {settings.businessName} — {settings.locationShort}
           </text>
           <text
             x="160"
@@ -83,7 +84,7 @@ export function ShowroomMapPlaceholder() {
             fontSize="11"
             fontFamily="Plus Jakarta Sans, sans-serif"
           >
-            JP Nagar Corridor
+            Central Avenue (Demo)
           </text>
           <text
             x="575"
@@ -92,7 +93,7 @@ export function ShowroomMapPlaceholder() {
             fontSize="11"
             fontFamily="Plus Jakarta Sans, sans-serif"
           >
-            Outer Ring Road / Silk Board
+            North Ring Road (Demo)
           </text>
         </svg>
 

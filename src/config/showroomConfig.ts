@@ -2,21 +2,21 @@ import type {ShowroomSettings, WhyChooseItem} from '../types/showroom';
 
 /**
  * CONFIGURABLE SHOWROOM PLACEHOLDERS
- * Replace these sample values before deploying to production for R & L Consultancy.
+ * Replace these sample values before deploying to production for Bike World.
  * All initial values are clearly marked as demonstration placeholders.
  */
 export const DEFAULT_SHOWROOM_SETTINGS: ShowroomSettings = {
-  businessName: 'R & L Consultancy',
-  locationShort: 'BTM Layout, Bengaluru',
-  locationFull: 'BTM Layout, Bengaluru, Karnataka, India',
+  businessName: 'Bike World',
+  locationShort: 'Auto Hub Road, Demo City',
+  locationFull: 'Plot 42, Auto Hub Road (Demo Address), Demo City, India',
   // Placeholder WhatsApp number (country code + 10-digit placeholder).
   // Replace with the showroom owner's verified WhatsApp Business number.
   whatsappNumber: '910000000000',
-  phoneDisplay: '+91 00000 00000 (Placeholder)',
-  emailDisplay: 'showroom@rlconsultancy-demo.example',
+  phoneDisplay: '+91 00000 00000 (Demo)',
+  emailDisplay: 'showroom@bikeworld-demo.example',
   businessHours: 'Mon – Sun: 10:00 AM – 8:00 PM (Sample Hours)',
-  instagramHandle: '@rlconsultancy.demo',
-  facebookHandle: 'R & L Consultancy Bengaluru (Demo)',
+  instagramHandle: '@bikeworld.demo',
+  facebookHandle: 'Bike World Showroom (Demo)',
 };
 
 export const HERO_SHOWROOM_IMAGE =
@@ -37,7 +37,7 @@ export const DEFAULT_WHY_CHOOSE: WhyChooseItem[] = [
     title: 'Quality Checked Bikes',
     metric: 'Multi-Point Demo Inspection',
     description:
-      'Every pre-owned motorcycle in our BTM Layout showroom undergoes mechanical, electrical, brake, and chassis verification before display.',
+      'Every pre-owned motorcycle in the Bike World showroom undergoes mechanical, electrical, brake, and chassis verification before display.',
   },
   {
     id: 'wc-2',
@@ -58,7 +58,7 @@ export const DEFAULT_WHY_CHOOSE: WhyChooseItem[] = [
     title: 'Easy Enquiry Process',
     metric: 'Direct WhatsApp & Test Rides',
     description:
-      'Reserve a showroom visit or schedule a test ride in BTM Layout directly via WhatsApp or our quick enquiry form in under a minute.',
+      'Reserve a showroom visit or schedule a test ride at our demo showroom directly via WhatsApp or our quick enquiry form in under a minute.',
   },
 ];
 
@@ -89,5 +89,5 @@ export function buildBikeWhatsAppMessage(params: {
   id: string;
   price: number;
 }): string {
-  return `Hello R & L Consultancy (BTM Layout, Bengaluru), I am enquiring about the demo listing: ${params.year} ${params.brand} ${params.model} (ID: ${params.id}) listed at ${formatINR(params.price)}. Please share availability and test-ride details.`;
+  return `Hello Bike World (Demo Showroom), I am enquiring about the demo listing: ${params.year} ${params.brand} ${params.model} (ID: ${params.id}) listed at ${formatINR(params.price)}. Please share availability and test-ride details.`;
 }

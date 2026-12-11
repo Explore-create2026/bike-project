@@ -6,7 +6,7 @@ export function MobileStickyWhatsApp() {
   const {settings} = useShowroom();
   const url = buildWhatsAppUrl(
     settings.whatsappNumber,
-    'Hello R & L Consultancy (BTM Layout, Bengaluru), I would like to enquire about pre-owned motorcycles.'
+    `Hello ${settings.businessName} (${settings.locationShort}), I would like to enquire about pre-owned motorcycles.`
   );
 
   return (

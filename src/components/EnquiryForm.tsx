@@ -20,7 +20,7 @@ const CONTACT_TIMES = [
 export function EnquiryForm({
   selectedBike,
   title = 'Send Showroom Enquiry',
-  subtitle = 'Submit your enquiry for this demo listing or request a callback from R & L Consultancy, BTM Layout.',
+  subtitle = 'Submit your enquiry for this demo listing or request a callback from Bike World (Demo Showroom).',
 }: EnquiryFormProps) {
   const {bikes, settings, addEnquiry} = useShowroom();
 
@@ -101,7 +101,7 @@ export function EnquiryForm({
   const prefilledWhatsAppUrl = submittedPayload
     ? buildWhatsAppUrl(
         settings.whatsappNumber,
-        `Hello R & L Consultancy (BTM Layout, Bengaluru),\nName: ${submittedPayload.customerName}\nMobile: ${submittedPayload.mobileNumber}\nInterested Bike: ${submittedPayload.bikeLabel}\nPreferred Contact Time: ${submittedPayload.preferredContactTime}\nMessage: ${submittedPayload.message}`
+        `Hello ${settings.businessName} (${settings.locationShort}),\nName: ${submittedPayload.customerName}\nMobile: ${submittedPayload.mobileNumber}\nInterested Bike: ${submittedPayload.bikeLabel}\nPreferred Contact Time: ${submittedPayload.preferredContactTime}\nMessage: ${submittedPayload.message}`
       )
     : '#';
 

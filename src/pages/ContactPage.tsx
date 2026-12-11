@@ -9,7 +9,7 @@ export function ContactPage() {
 
   const whatsAppUrl = buildWhatsAppUrl(
     settings.whatsappNumber,
-    'Hello R & L Consultancy (BTM Layout, Bengaluru), I would like to schedule a showroom visit or enquire about a motorcycle.'
+    `Hello ${settings.businessName} (${settings.locationShort}), I would like to schedule a showroom visit or enquire about a motorcycle.`
   );
 
   return (
@@ -20,10 +20,10 @@ export function ContactPage() {
             Showroom Contact · Demo Placeholders
           </p>
           <h1 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-white">
-            Contact R &amp; L Consultancy
+            Contact {settings.businessName}
           </h1>
           <p className="text-sm sm:text-base text-[#A1A1AA] mt-2 leading-relaxed">
-            Reach out to our BTM Layout, Bengaluru showroom team for bike availability, test-ride bookings, or general pre-owned motorcycle enquiries.
+            Reach out to our {settings.locationShort} showroom team for bike availability, test-ride bookings, or general pre-owned motorcycle enquiries.
           </p>
         </div>
 

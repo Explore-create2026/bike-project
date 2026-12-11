@@ -10,7 +10,7 @@ export function Footer() {
 
   const whatsAppUrl = buildWhatsAppUrl(
     settings.whatsappNumber,
-    'Hello R & L Consultancy, I would like to connect regarding pre-owned motorcycles.'
+    `Hello ${settings.businessName}, I would like to connect regarding pre-owned motorcycles.`
   );
 
   return (
@@ -22,7 +22,7 @@ export function Footer() {
               <BrandLogo />
             </Link>
             <p className="text-sm leading-relaxed text-[#A1A1AA]">
-              Pre-owned two-wheeler showcase for R &amp; L Consultancy in BTM Layout, Bengaluru. Built to present curated Indian motorcycles with clear specifications and direct WhatsApp enquiry.
+              Pre-owned two-wheeler showcase for {settings.businessName} at {settings.locationShort}. Built to present curated Indian motorcycles with clear specifications and direct WhatsApp enquiry.
             </p>
             <p className="text-xs text-[#71717A]">
               Note: Inventory, pricing, and testimonials shown on this site are demonstration placeholders for presentation only.
@@ -136,7 +136,7 @@ export function Footer() {
 
         <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#71717A]">
           <p>
-            © {new Date().getFullYear()} R &amp; L Consultancy · BTM Layout, Bengaluru, Karnataka, India. Demo Presentation Website.
+            © {new Date().getFullYear()} {settings.businessName} · {settings.locationFull}. Demo Presentation Website.
           </p>
           <p>Prices shown in Indian Rupees (₹) are fictional sample figures.</p>
         </div>

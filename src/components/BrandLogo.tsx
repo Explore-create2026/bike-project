@@ -10,14 +10,14 @@ export function BrandLogo({compact = false}: BrandLogoProps) {
           compact ? 'text-xl' : 'text-2xl'
         }`}
       >
-        R <span className="text-[#FF6B22]">&amp;</span> L
+        BIKE <span className="text-[#FF6B22]">WORLD</span>
       </span>
       <span
-        className={`font-sans font-semibold tracking-[0.26em] text-[#A1A1AA] ${
+        className={`font-sans font-semibold tracking-[0.22em] text-[#A1A1AA] ${
           compact ? 'text-[9px] mt-0.5' : 'text-[10px] mt-0.5'
         }`}
       >
-        CONSULTANCY
+        PRE-OWNED SHOWROOM
       </span>
     </span>
   );

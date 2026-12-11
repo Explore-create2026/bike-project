@@ -11,11 +11,11 @@ const INSPECTION_POINTS = [
   'Brake pads, discs, ABS sensor & tyre tread depth check',
   'Electrical harness, battery health, LED & switchgear verification',
   'Registration certificate (RC), chassis/engine number & transfer readiness',
-  'Supervised Bengaluru road test before showroom display',
+  'Supervised road test before showroom display',
 ];
 
 export function AboutPage() {
-  const {whyChooseItems} = useShowroom();
+  const {settings, whyChooseItems} = useShowroom();
 
   return (
     <div className="bg-[#080808] min-h-screen py-12 lg:py-16">
@@ -24,13 +24,13 @@ export function AboutPage() {
           <div className="lg:col-span-6 space-y-5">
             <p className="inline-flex items-center gap-2 text-xs font-medium text-[#FF6B22]">
               <MapPin className="w-4 h-4" />
-              <span>BTM Layout, Bengaluru, Karnataka</span>
+              <span>{settings.locationFull}</span>
             </p>
             <h1 className="font-display text-4xl sm:text-5xl font-bold tracking-tight text-white text-balance">
               Built For Riders Who Value Honest Pre-Owned Motorcycles
             </h1>
             <p className="text-sm sm:text-base text-[#D4D4D8] leading-relaxed">
-              R &amp; L Consultancy is a Bengaluru-based pre-owned two-wheeler dealership focused on clean, road-ready motorcycles and scooters from India&apos;s most trusted brands. From daily 125cc city commuters to 350cc–400cc weekend tourers, every listing is presented with clear specifications and transparent showroom guidance.
+              {settings.businessName} is a pre-owned two-wheeler dealership focused on clean, road-ready motorcycles and scooters from India&apos;s most trusted brands. From daily 125cc city commuters to 350cc–400cc weekend tourers, every listing is presented with clear specifications and transparent showroom guidance.
             </p>
             <p className="text-xs text-[#71717A]">
               Client Presentation Note: Marketing statements and sample inventory shown in this preview are demonstration placeholders ready to be customised by the showroom owner.
@@ -56,7 +56,7 @@ export function AboutPage() {
             <div className="aspect-[16/10] rounded-lg overflow-hidden border border-white/10 bg-[#111111]">
               <img
                 src={HERO_SHOWROOM_IMAGE}
-                alt="R & L Consultancy Motorcycle Showroom Interior"
+                alt={`${settings.businessName} Motorcycle Showroom Interior`}
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
@@ -71,7 +71,7 @@ export function AboutPage() {
               Our Commitment
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-white">
-              Why Choose R &amp; L Consultancy?
+              Why Choose {settings.businessName}?
             </h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

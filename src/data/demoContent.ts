@@ -31,7 +31,7 @@ export const HOW_IT_WORKS_STEPS = [
     step: '02',
     title: 'Select your preferred bike',
     description:
-      'Inspect complete odometer readings, ownership history, Bengaluru registration codes, and mechanical highlights.',
+      'Inspect complete odometer readings, ownership history, sample registration codes, and mechanical highlights.',
   },
   {
     step: '03',
@@ -43,7 +43,7 @@ export const HOW_IT_WORKS_STEPS = [
     step: '04',
     title: 'Schedule a test ride',
     description:
-      'Visit R & L Consultancy in BTM Layout, Bengaluru to inspect the motorcycle in person and take a supervised test ride.',
+      'Visit Bike World at Auto Hub Road, Demo City to inspect the motorcycle in person and take a supervised test ride.',
   },
   {
     step: '05',
@@ -57,16 +57,16 @@ export const DEMO_TESTIMONIALS: DemoTestimonial[] = [
   {
     id: 'test-1',
     customerName: 'Karthik Rao (Sample Profile)',
-    locality: 'HSR Layout, Bengaluru',
+    locality: 'North Sector, Demo City',
     bikePurchased: '2022 Royal Enfield Classic 350',
-    outcome: 'Inspected in BTM Layout & ridden 4,500 km trouble-free',
+    outcome: 'Inspected at Bike World & ridden 4,500 km trouble-free',
     quote:
-      'I wanted a clean J-series Classic 350 without dealer guesswork. The team showed every service note upfront, arranged a morning test ride around BTM Layout, and completed the transfer smoothly.',
+      'I wanted a clean J-series Classic 350 without dealer guesswork. The team showed every service note upfront, arranged a morning test ride around Auto Hub Road, and completed the transfer smoothly.',
   },
   {
     id: 'test-2',
     customerName: 'Meghana Nair (Sample Profile)',
-    locality: 'JP Nagar, Bengaluru',
+    locality: 'Central Avenue, Demo City',
     bikePurchased: '2022 Honda Activa 6G',
     outcome: 'Same-day showroom inspection & clear paperwork',
     quote:
@@ -75,11 +75,11 @@ export const DEMO_TESTIMONIALS: DemoTestimonial[] = [
   {
     id: 'test-3',
     customerName: 'Arjun Deshmukh (Sample Profile)',
-    locality: 'Koramangala, Bengaluru',
+    locality: 'East Park, Demo City',
     bikePurchased: '2023 Yamaha MT-15',
-    outcome: 'Upgraded within budget with verified KA-05 registration',
+    outcome: 'Upgraded within budget with verified demo registration',
     quote:
-      'Compared three 150–200cc naked bikes side by side at R & L Consultancy. Having multiple Indian brands ready for comparison saved me weeks of searching classifieds.',
+      'Compared three 150–200cc naked bikes side by side at Bike World. Having multiple Indian brands ready for comparison saved me weeks of searching classifieds.',
   },
 ];
 
@@ -88,10 +88,10 @@ export const INITIAL_DEMO_ENQUIRIES: Enquiry[] = [
     id: 'ENQ-1041',
     customerName: 'Siddharth Menon (Demo)',
     mobileNumber: '9800001122',
-    interestedBikeId: 'RL-RE-001',
+    interestedBikeId: 'BW-RE-001',
     interestedBikeName: '2022 Royal Enfield Classic 350',
     preferredContactTime: 'Morning (10 AM – 1 PM)',
-    message: 'Interested in checking the Classic 350 this Saturday morning at BTM Layout.',
+    message: 'Interested in checking the Classic 350 this Saturday morning at the Auto Hub Road showroom.',
     createdAt: '2026-11-28T09:15:00.000Z',
     status: 'New',
   },
@@ -99,10 +99,10 @@ export const INITIAL_DEMO_ENQUIRIES: Enquiry[] = [
     id: 'ENQ-1042',
     customerName: 'Priya Krishnan (Demo)',
     mobileNumber: '9800003344',
-    interestedBikeId: 'RL-YM-012',
+    interestedBikeId: 'BW-YM-012',
     interestedBikeName: '2023 Yamaha MT-15',
     preferredContactTime: 'Evening (4 PM – 8 PM)',
-    message: 'Could you confirm if the KA-05 registration documents are ready for transfer?',
+    message: 'Could you confirm if the demo registration documents are ready for transfer?',
     createdAt: '2026-11-27T14:40:00.000Z',
     status: 'Contacted',
   },
@@ -110,7 +110,7 @@ export const INITIAL_DEMO_ENQUIRIES: Enquiry[] = [
     id: 'ENQ-1043',
     customerName: 'Vikram Shetty (Demo)',
     mobileNumber: '9800005566',
-    interestedBikeId: 'RL-KT-028',
+    interestedBikeId: 'BW-KT-028',
     interestedBikeName: '2022 KTM Duke 250',
     preferredContactTime: 'Afternoon (1 PM – 4 PM)',
     message: 'Looking to book a test ride for the Duke 250 tomorrow afternoon.',
